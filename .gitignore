@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Bundled offline wheelhouse (Windows-only wheels; see README / Releases)
+wheelhouse/
+
+# Generated per-build file manifest
+package-manifest.json
+
+# Agent runtime caches and outputs
+.ocr_cache/
+填色/
+*.log

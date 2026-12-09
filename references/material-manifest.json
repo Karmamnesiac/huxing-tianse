@@ -1,0 +1,48 @@
+{
+  "source": "user-supplied independent floor-plan palette swatches",
+  "texture_tile": [1000, 1000],
+  "assets": {
+    "bedroom": {
+      "file": "wood_warm_gray.png",
+      "role": "warm gray wood floor",
+      "alpha": "opaque prepared tile; repeat the complete swatch without cropping"
+    },
+    "bathroom": {
+      "file": "bathroom_cool_gray.png",
+      "role": "cool gray bathroom tile",
+      "alpha": "legacy reference asset; current simplified mapping uses public stone"
+    },
+    "public": {
+      "file": "public_stone_light_gray.png",
+      "role": "light gray public stone",
+      "alpha": "opaque prepared tile; repeat the complete swatch without cropping"
+    },
+    "core": {
+      "file": "core_medium_gray.png",
+      "role": "medium gray shared lobby, lift, and stair core",
+      "approx_rgb": [172, 172, 172]
+    },
+    "terrace": {
+      "file": "terrace_green.png",
+      "role": "pale green terrace, including错层悬挑平台",
+      "solid_color_file": "terrace_deep_green.png",
+      "approx_rgb": [219, 234, 203]
+    },
+    "equipment_platform": {
+      "file": "equipment_pale_green.png",
+      "role": "pale equipment platform source marking only; equipment platforms remain unfilled in final output",
+      "approx_rgb": [243, 249, 239]
+    },
+    "plants": {
+      "file": "landscape_plants.png",
+      "role": "optional plant overlay for landscape areas"
+    },
+    "background": {
+      "file": "white_background.png",
+      "role": "white page/background",
+      "approx_rgb": [255, 255, 255]
+    }
+  },
+  "policy": "These prepared palette assets are the fixed standard. Only replace them when the user explicitly supplies a new reference standard."
+}
+

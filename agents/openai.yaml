@@ -1,0 +1,5 @@
+interface:
+  display_name: "户型填色"
+  short_description: "Color layered floor plans with room-specific finishes"
+  default_prompt: "Use $huxing-tianse to batch-color these architectural floor plans with OCR room labels and the bundled materials, preserving white walls and furniture and treating each unit independently."
+
